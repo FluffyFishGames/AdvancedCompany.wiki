@@ -11,6 +11,7 @@ Compability is always a complex question. I assemble this list according to repo
 * WeatherMultipliers
 * ExtraDaysToDeadline
 * IncreasedDeadlines
+* MikesTweaks
 
 **Fully compatible with integration or compability mode:**
 * Coroner
