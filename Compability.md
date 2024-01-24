@@ -1,11 +1,11 @@
 Compability is always a complex question. I assemble this list according to reports from the community and improvements I make to ensure compability.
 
-## Fully compatible with integration or compability mode:
+**Fully compatible with integration or compability mode:**
 * Coroner
 * TooManyEmotes
 * Mirror
 
-## Compatible:
+**Compatible:**
 * MoreEmotes / BetterEmotes
   * There seems to be a problem with player models?
 * Skinwalker
@@ -19,9 +19,9 @@ Compability is always a complex question. I assemble this list according to repo
 * LethalThings
   * Utility belt wont work correctly. So deactivate it.
 * LethalProgression
-  * Deactivating all inventory based upgrades.
+  * Deactivate all inventory based upgrades.
 * LateGame Upgrades
-  * Item name conflict can appear. Try "rcketboots" for rocket boots and "helmetlamp" for helmet lamp.
+  * Item name conflict can appear. Try the portable terminal to buy items.
 * BetterTerminal
 * cirnofumoscrap
 * Dissonance Lag Fix
@@ -30,14 +30,13 @@ Compability is always a complex question. I assemble this list according to repo
 * Terminal Clock
 * LCBetterSaves
 * Better ItemScan
+* QuotaRollover
 
-## Minor problems:
+**Minor problems:**
 - IntroTweaks
   * Cosmetics menu not working in main menu.
-- QuotaRollover
-  * Will reward XP every day after reaching quota.
 
-## Incompatible or major problems:
+**Incompatible or major problems:**
 * LCVR
 * FlashlightFix (Functionality is already present in AC)
 * HotbarTweaks (Functionality is already present in AC)
