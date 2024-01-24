@@ -1,5 +1,17 @@
 Compability is always a complex question. I assemble this list according to reports from the community and improvements I make to ensure compability.
 
+**Mods you dont need as AdvancedCompany is having its own solution for those problems:**
+* MoreCompany
+* BiggerLobby
+* ShipLobby
+* LateCompany
+* LethalCompanyVariables
+* LethalUtilities
+* FlashlightFix
+* WeatherMultipliers
+* ExtraDaysToDeadline
+* IncreasedDeadlines
+
 **Fully compatible with integration or compability mode:**
 * Coroner
 * TooManyEmotes
