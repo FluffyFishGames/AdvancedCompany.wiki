@@ -51,6 +51,8 @@ Compability is always a complex question. I assemble this list according to repo
 
 **Incompatible or major problems:**
 * LCVR
+* JetpackHandling
+  - Jump height perk wont work
 * FlashlightFix (Functionality is already present in AC)
 * HotbarTweaks (Functionality is already present in AC)
 * HotbarPlus (Functionality is already present in AC)
