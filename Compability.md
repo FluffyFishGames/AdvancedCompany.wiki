@@ -46,6 +46,8 @@ Compability is always a complex question. I assemble this list according to repo
 * QuotaRollover
 
 **Minor problems:**
+- Lethal Company Enhancer
+  * Deactivate the scrap saver in Lethal Company Enhancer to make it work.
 - IntroTweaks
   * Cosmetics menu not working in main menu.
 
