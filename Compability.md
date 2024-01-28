@@ -46,6 +46,8 @@ Compability is always a complex question. I assemble this list according to repo
 * QuotaRollover
 
 **Minor problems:**
+- BetterEXP
+  * Endscreen is showing earned XP as part of the name due to how BetterEXP adds that info.
 - Lethal Company Enhancer
   * Deactivate the scrap saver in Lethal Company Enhancer to make it work.
 - IntroTweaks
