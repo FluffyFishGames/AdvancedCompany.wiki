@@ -23,6 +23,9 @@ Compability is always a complex question. I assemble this list according to repo
   * There seems to be a problem with player models?
 * Skinwalker
 * Mimics
+* badasscompany
+* glizzy emotes
+* broiilers emotes
 * ShipLoot
 * SpectateEnemies
 * Helmet Cameras
