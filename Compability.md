@@ -63,3 +63,4 @@ Compability is always a complex question. I assemble this list according to repo
 * FlashlightFix (Functionality is already present in AC)
 * HotbarTweaks (Functionality is already present in AC)
 * HotbarPlus (Functionality is already present in AC)
+* FairAI (Breaking due to lazy prefix return false modding copying whole game methods)
