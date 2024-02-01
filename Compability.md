@@ -57,6 +57,8 @@ Compability is always a complex question. I assemble this list according to repo
   * Cosmetics menu not working in main menu.
 
 **Incompatible or major problems:**
+* MoreHead
+  - Incompatible as its written entirely for MoreCompany specifically.
 * LCVR
 * JetpackHandling
   - Jump height perk wont work
