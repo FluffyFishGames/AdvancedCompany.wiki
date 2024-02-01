@@ -19,8 +19,6 @@ Compability is always a complex question. I assemble this list according to repo
 * Mirror
 
 **Compatible:**
-* MoreEmotes / BetterEmotes
-  * There seems to be a problem with player models?
 * Skinwalker
 * Mimics
 * badasscompany
@@ -49,6 +47,8 @@ Compability is always a complex question. I assemble this list according to repo
 * QuotaRollover
 
 **Minor problems:**
+- MoreEmotes
+  * Some custom animations of Advanced Company wont be present due to animation compability mode.
 - BetterEXP
   * Endscreen is showing earned XP as part of the name due to how BetterEXP adds that info.
 - Lethal Company Enhancer
