@@ -53,13 +53,13 @@ Compability is always a complex question. I assemble this list according to repo
   * Endscreen is showing earned XP as part of the name due to how BetterEXP adds that info.
 - Lethal Company Enhancer
   * Deactivate the scrap saver in Lethal Company Enhancer to make it work.
-- IntroTweaks
-  * Cosmetics menu not working in main menu.
 
 **Incompatible or major problems:**
 * MoreHead
   - Incompatible as its written entirely for MoreCompany specifically.
 * LCVR
+* FontFixer
+  - Mod needs to add characters for portable terminal to work or not touch the fonts of AdvancedCompany.
 * JetpackHandling
   - Jump height perk wont work
 * FlashlightFix (Functionality is already present in AC)
