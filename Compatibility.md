@@ -18,11 +18,11 @@ Compatibility is always a complex question. I assemble this list according to re
 * TooManyEmotes
 * Mirror
 * ReservedSlots
-  - With hotbar change deactivation. Please dont submit tickets regarding errors happening with hotbar changed being deactivated)
+  - With hotbar change deactivation. Please dont submit tickets regarding errors happening with hotbar changes being deactivated)
 * HotbarPlus 
-  - With hotbar change deactivation. Please dont submit tickets regarding errors happening with hotbar changed being deactivated)
+  - With hotbar change deactivation. Please dont submit tickets regarding errors happening with hotbar changes being deactivated)
 * HotbarTweaks
-  - With hotbar change deactivation. Please dont submit tickets regarding errors happening with hotbar changed being deactivated)
+  - With hotbar change deactivation. Please dont submit tickets regarding errors happening with hotbar changes being deactivated)
 
 **Compatible:**
 * Skinwalker
