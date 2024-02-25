@@ -17,6 +17,12 @@ Compatibility is always a complex question. I assemble this list according to re
 * Coroner
 * TooManyEmotes
 * Mirror
+* ReservedSlots
+  - With hotbar change deactivation. Please dont submit tickets regarding errors happening with hotbar changed being deactivated)
+* HotbarPlus 
+  - With hotbar change deactivation. Please dont submit tickets regarding errors happening with hotbar changed being deactivated)
+* HotbarTweaks
+  - With hotbar change deactivation. Please dont submit tickets regarding errors happening with hotbar changed being deactivated)
 
 **Compatible:**
 * Skinwalker
@@ -63,6 +69,4 @@ Compatibility is always a complex question. I assemble this list according to re
 * JetpackHandling
   - Jump height perk wont work
 * FlashlightFix (Functionality is already present in AC)
-* HotbarTweaks (Functionality is already present in AC)
-* HotbarPlus (Functionality is already present in AC)
 * FairAI (Breaking due to lazy prefix return false modding copying whole game methods)
